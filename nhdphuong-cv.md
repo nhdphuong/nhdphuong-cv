@@ -7,6 +7,11 @@
 
 ### Senior QA Engineer @ what3words – 09/2026 - Present
 
+- Migrated end-to-end tests for the core features from Cypress to Playwright
+  with BDD.
+- Connected the test framework to a test management tool (Testomat.io): CI
+  reports PR, nightly, and on-demand runs with their steps, and keeps test cases
+  in sync with the code.
 - Built an agent harness that takes a ticket through to tests and a draft PR:
   understand, probe the live API, plan with HTSM, review, write, run, report.
 - Added gate modes for human review, hard stops (production, a red smoke run, a
@@ -16,13 +21,15 @@
 - Made the AI chat tests more reliable: an LLM judge scores each reply against
   set criteria and cites evidence.
 - Moved test execution to GitHub Actions with DevOps: label-driven PR runs,
-  changed-tests-only runs, per-environment runs, and daily runs reported to
-  Slack.
+  runs of only the changed test cases, per-environment runs, and daily runs
+  reported to Slack.
 - Led regression testing for infrastructure upgrades, service migrations, and
   new endpoints across staging, preprod, and production.
 - Improved the test design so the API test suite can run fully in parallel,
   using per-worker test accounts and secrets loaded from .env.
-- Improved code quality with enforced naming and lint rules.
+- Improved code quality with enforced naming and lint rules, including a
+  custom rule that puts every test action in a named step for readable
+  reports.
 
 ### Automation Engineer @ what3words – 01/2026 - 09/2026
 
@@ -90,7 +97,7 @@
 
 - 2 years of Java automation.
 - 2 years of Python automation and REST API development.
-- 1 year of TypeScript and Playwright API test automation.
+- 1 year of TypeScript and Playwright test automation (API and web).
 - Able to quickly write Bash shell scripts to speed up ad hoc testing.
 - Basic skills in C/C++, C#, HTML/CSS, and PHP.
 
